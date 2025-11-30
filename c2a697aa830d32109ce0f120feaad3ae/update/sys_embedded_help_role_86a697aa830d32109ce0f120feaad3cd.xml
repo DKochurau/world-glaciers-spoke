@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>10</order>
+        <role display_value="x_481235_world_g_0.admin" name="x_481235_world_g_0.admin">0aa697aa830d32109ce0f120feaad3c9</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-09 20:06:36</sys_created_on>
+        <sys_id>86a697aa830d32109ce0f120feaad3cd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>0aa697aa830d32109ce0f120feaad3c9</sys_name>
+        <sys_package display_value="World Glaciers Spoke" source="x_481235_world_g_0">c2a697aa830d32109ce0f120feaad3ae</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="World Glaciers Spoke">c2a697aa830d32109ce0f120feaad3ae</sys_scope>
+        <sys_update_name>sys_embedded_help_role_86a697aa830d32109ce0f120feaad3cd</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-09 20:06:36</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>
